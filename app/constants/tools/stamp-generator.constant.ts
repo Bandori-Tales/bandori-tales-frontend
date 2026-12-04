@@ -212,6 +212,11 @@ export const StampImages = [
     url: '/images/tools/stamp-generator/houka_adore_geniuses.webp',
   },
   {
+    id: 'houka_heres_water',
+    label: "Houka Here's Water",
+    url: '/images/tools/stamp-generator/houka_heres_water_geniuses.webp',
+  },
+  {
     id: 'houka_meet_again',
     label: 'Houka Meet Again',
     url: '/images/tools/stamp-generator/houka_meet_again.webp',
@@ -312,6 +317,21 @@ export const StampImages = [
     url: '/images/tools/stamp-generator/mahoro_watch_over_us.webp',
   },
   {
+    id: 'mana_half_donut',
+    label: 'Mana Donut Half',
+    url: '/images/tools/stamp-generator/mana_half_donut.webp',
+  },
+  {
+    id: 'manager_the_best',
+    label: 'manager The Best',
+    url: '/images/tools/stamp-generator/manager_the_best.webp',
+  },
+  {
+    id: 'marukun_your_friend',
+    label: "Maru-kun I'm Your Friend",
+    url: '/images/tools/stamp-generator/maru_kun_im_your_friend.webp',
+  },
+  {
     id: 'mashiro_cheer',
     label: 'Mashiro Cheering',
     url: '/images/tools/stamp-generator/mashiro_cheer.webp',
@@ -390,6 +410,11 @@ export const StampImages = [
     id: 'mutsumi_not_good',
     label: 'Mutsumi Not Good For Health',
     url: '/images/tools/stamp-generator/mutsumi_not_good.webp',
+  },
+  {
+    id: 'mutsumi_can_do_this',
+    label: 'Mutsumi We Can Do This',
+    url: '/images/tools/stamp-generator/mutsumi_can_do_this.webp',
   },
   {
     id: 'mutsumi_amimir',
@@ -562,6 +587,11 @@ export const StampImages = [
     url: '/images/tools/stamp-generator/sakiko_peek.webp',
   },
   {
+    id: 'sakiko_tot',
+    label: 'Sakiko Trick Or Treat Desuwa',
+    url: '/images/tools/stamp-generator/sakiko_trick_or_treat_desuwa.webp',
+  },
+  {
     id: 'saya_question',
     label: 'Saya Jennifer?',
     url: '/images/tools/stamp-generator/saya_question.webp',
@@ -675,6 +705,11 @@ export const StampImages = [
     id: 'tomori_do_our_best',
     label: 'Tomori Do Our Best',
     url: '/images/tools/stamp-generator/tomori_do_our_best.webp',
+  },
+  {
+    id: 'tomori_happy_halloween',
+    label: 'Tomori Happy Halloween',
+    url: '/images/tools/stamp-generator/tomori_happy_halloween.webp',
   },
   {
     id: 'tomori_sing',

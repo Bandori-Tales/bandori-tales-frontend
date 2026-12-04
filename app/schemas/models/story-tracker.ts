@@ -149,6 +149,7 @@ const SortOperation = {
 } as const;
 
 export const SearchOperationSchema = v.enum(SearchOperation);
+export const SortOperationSchema = v.enum(SortOperation);
 
 export const BandoriStoryFormSchema = v.object({
   search: v.pipe(
@@ -182,7 +183,7 @@ export const BandoriStoryFormSchema = v.object({
   side_character: v.array(v.pipe(v.number(), v.minValue(1), v.maxValue(60))),
   side_character_operation: SearchOperationSchema,
   order_by: v.pipe(v.string(), v.trim(), v.maxLength(20)),
-  order_type: v.enum(SortOperation),
+  order_type: SortOperationSchema,
 });
 
 export const BandoriStoryQuerySchema = v.object({
@@ -200,7 +201,7 @@ export const BandoriStoryQuerySchema = v.object({
   side_character: v.array(v.pipe(v.number(), v.minValue(1), v.maxValue(60))),
   side_character_operation: SearchOperationSchema,
   order_by: v.pipe(v.string(), v.trim(), v.maxLength(20)),
-  order_type: v.enum(SortOperation),
+  order_type: SortOperationSchema,
 });
 
 export type IReadingStatus = v.InferInput<typeof ReadingStatusSchema>;

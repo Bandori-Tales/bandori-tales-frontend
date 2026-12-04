@@ -37,7 +37,7 @@ export default function TitleSection({
       )}
 
       <div className="flex flex-col gap-y-3 text-start">
-        <Text type="t" className="font-semibold text-primary">
+        <Text type="t" className="font-semibold text-foreground-lighter">
           {title}
         </Text>
 

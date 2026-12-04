@@ -1,5 +1,6 @@
 import {
-  Book,
+  BookAudio,
+  BookHeadphones,
   DiscAlbum,
   Info,
   Joystick,
@@ -41,9 +42,16 @@ export const MainFeatures = [
   },
   {
     title: 'Story Arc',
-    description: 'A fanmade defined arc for BanG Dream! stories',
+    description: 'A fan-defined arc for BanG Dream! stories',
     href: '/story-arc',
-    icon: Book,
+    icon: BookHeadphones,
+    isDisabled: true,
+  },
+  {
+    title: 'Story Playlist',
+    description: 'A recommended-to-watch playlist of BanG Dream! stories',
+    href: '/playlist',
+    icon: BookAudio,
     isDisabled: true,
   },
   {
@@ -110,12 +118,27 @@ export const ToolFeatures = {
       href: 'https://bandori.party',
       profilePicture: '/images/tools/other/bandoriparty.webp',
     },
+    {
+      title: 'Yumemita Directory',
+      description:
+        "A comprehensive fan-built guide to BanG Dream!'s Mugendai Mewtype for the EN speaking fandom.",
+      author: 'YD Team',
+      href: 'https://yumemitadirectory.crd.co/',
+      profilePicture: '/images/tools/other/ymmt_directory.webp',
+    },
   ] satisfies SiteFeature[],
 };
 
 export const GameFeatures = {
   internal: [] satisfies SiteFeature[],
   other: [
+    {
+      title: 'Bandori Doujin 10th Game',
+      description: 'Various minigames created in celebration of BanG Dream! 10th anniversary',
+      author: 'BDD10 Team',
+      href: 'https://www.bangdreamdoujin10thgame.com/',
+      profilePicture: '/images/games/other/bandoridoujin10thgame.webp',
+    },
     {
       title: 'BDON Heardle',
       description: 'Fan-made browser games for BanG Dream! Our Notes',

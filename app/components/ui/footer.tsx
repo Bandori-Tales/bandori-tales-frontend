@@ -71,15 +71,15 @@ export default function Footer() {
         <div className="border-x border-x-primary-foreground h-4 w-px" />
 
         <FooterButton
-          text="Credits"
-          linkUrl="/about/credits"
+          text="Terms & Policies"
+          linkUrl="/about/terms-and-policies"
         />
-        
+
         <div className="border-x border-x-primary-foreground h-4 w-px" />
 
         <FooterButton
-          text="Terms & Policies"
-          linkUrl="/about/terms-and-policies"
+          text="Credits"
+          linkUrl="/about/credits"
         />
       </div>
     </footer>

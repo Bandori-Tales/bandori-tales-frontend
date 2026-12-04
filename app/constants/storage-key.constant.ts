@@ -35,6 +35,10 @@ export const LOCAL_STORAGE_KEY = {
     SETTING: 'user-track/setting',
     LAST_UPDATE: 'user-track/last-update',
   },
+  STORY_ARC: {
+    STORY_ARC_FILTER: 'story-arc/story-arc-filter',
+    PLAYLIST_FILTER: 'story-arc/playlist-filter',
+  },
   STAMP_GENERATOR: {
     SETTINGS: 'stamp-generator-settings',
     DATA: 'stamp-generator-data',

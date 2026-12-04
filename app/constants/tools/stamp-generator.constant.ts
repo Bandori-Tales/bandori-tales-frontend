@@ -214,7 +214,7 @@ export const StampImages = [
   {
     id: 'houka_heres_water',
     label: "Houka Here's Water",
-    url: '/images/tools/stamp-generator/houka_heres_water_geniuses.webp',
+    url: '/images/tools/stamp-generator/houka_heres_water.webp',
   },
   {
     id: 'houka_meet_again',
